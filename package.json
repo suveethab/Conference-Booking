@@ -1,0 +1,25 @@
+{
+  "name": "meeting-rooms-booking",
+  "version": "1.0.0",
+  "description": "43. MeetingRooms - Enterprise Conference Room & Hot-Desk Booking System with Services, Event Bus, Timer Function, App Configuration, and NL Booking Agent",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test tests/*.test.js",
+    "test:unit": "node --test tests/unit.test.js",
+    "test:integration": "node --test tests/integration.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "meeting-rooms",
+    "conference-booking",
+    "hot-desk",
+    "calendar-ics",
+    "booking-agent"
+  ],
+  "license": "MIT"
+}
